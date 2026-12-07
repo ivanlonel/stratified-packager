@@ -73,7 +73,7 @@ jobs:
         # path from the installed package.
         run: |
           lrelease="$(command -v lrelease-qt6 || true)"
-          [ -n "$lrelease" ] || lrelease="$(dpkg -L qt6-l10n-tools | grep -m1 '/lrelease$')"
+          [ -n "$lrelease" ] || lrelease="$(grep -m1 '/lrelease$' < <(dpkg -L qt6-l10n-tools))"
           : "${lrelease:?could not locate lrelease from qt6-l10n-tools}"
           "$lrelease" ${{ env.PROJECT_FOLDER }}/resources/i18n/*.ts
 
