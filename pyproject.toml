@@ -60,7 +60,7 @@ type = [
   "lxml-stubs~=0.5.1",
   "mypy[faster-cache]~=2.4.1",
   "pyqt6-stubs==20250824",
-  "ty~=0.0.113",
+  "ty~=1.2.0",
   "types-docutils~=0.23.0",
   { include-group = "doc-and-type" },
   { include-group = "test-and-type" },
