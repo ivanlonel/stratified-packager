@@ -39,20 +39,20 @@ dev = [
   "flake8-cognitive-complexity~=0.1.0",
   "flake8-qgis~=2.1.0",
   "flake8-rst-docstrings~=0.4.0",
-  "prek~=0.5.12",
+  "prek~=0.6.0",
   "pydoclint[flake8]~=0.12.0",
-  "pylint~=4.1.4",
+  "pylint~=4.1.5",
   "ruff~=0.17.6",
   { include-group = "test" },
   { include-group = "type" },
 ]
 test = [
-  "hypothesis~=6.170.17",
+  "hypothesis~=6.170.29",
   "pytest~=9.2.0",
   "pytest-cov~=7.1.0",
-  "pytest-qgis~=5.0.2",
+  "pytest-qgis~=5.0.3",
   "pytest-qt~=4.5.0",                  # requires either PyQt6, PyQt5 or PySide6 installed.
-  "semver~=3.2.0",
+  "semver~=3.2.1",
   "validators~=0.36.0",
   { include-group = "test-and-type" },
 ]
@@ -68,7 +68,7 @@ type = [
 doc = [
   "myst-parser[linkify]~=5.2.0",
   "sphinx-autobuild~=2025.8.25",
-  "sphinx-autodoc-typehints~=3.17.7",
+  "sphinx-autodoc-typehints~=3.17.9",
   "sphinx-copybutton~=0.5.2",
   "sphinx-rtd-theme~=3.1.0",
   { include-group = "doc-and-type" },
@@ -90,13 +90,13 @@ hook = [
   "mdformat-ruff~=0.1.3",
   "mdformat-toc~=0.5.0",
   "pre-commit-hooks~=6.0.0",
-  "pyproject-fmt~=2.31.2",
+  "pyproject-fmt~=2.31.4",
   "sync-with-uv~=0.7.0",
-  "uv~=0.13.10",
+  "uv~=0.13.13",
   "zizmor~=1.33.1",
 ]
 pack = [
-  "lxml~=6.2.0",
+  "lxml~=6.2.1",
   "pyqt6~=6.12",                           # For pylupdate. Soon to be replaced by qgis-plugin-ci[qt]~=3.0.0
   "qgis-plugin-ci~=2.11.1",
   "tzdata>=2026.6; sys_platform=='win32'",
