@@ -25,7 +25,7 @@ dynamic = [
   "version",
 ]
 optional-dependencies.debugpy = [
-  "debugpy~=1.8.22",
+  "debugpy~=1.8.23",
 ]
 optional-dependencies.zlib-ng = [
   "zlib-ng~=1.1.0",
@@ -39,38 +39,38 @@ dev = [
   "flake8-cognitive-complexity~=0.1.0",
   "flake8-qgis~=2.1.0",
   "flake8-rst-docstrings~=0.4.1",
-  "prek~=0.6.1",
-  "pydoclint[flake8]~=0.12.0",
-  "pylint~=4.2.0",
+  "prek~=0.6.2",
+  "pydoclint[flake8]~=0.12.1",
+  "pylint~=4.2.1",
   "ruff~=0.17.7",
   { include-group = "test" },
   { include-group = "type" },
 ]
 test = [
-  "hypothesis~=6.173.2",
+  "hypothesis~=6.179.0",
   "pytest~=9.2.0",
   "pytest-cov~=7.1.0",
   "pytest-qgis~=5.0.3",
   "pytest-qt~=4.5.0",                  # requires either PyQt6, PyQt5 or PySide6 installed.
-  "semver~=3.2.1",
+  "semver~=3.2.2",
   "validators~=0.36.0",
   { include-group = "test-and-type" },
 ]
 type = [
   "lxml-stubs~=0.5.1",
-  "mypy[faster-cache]~=2.4.1",
+  "mypy[faster-cache]~=2.5.0",
   "pyqt6-stubs==20250824",
-  "ty~=1.4.0",
-  "types-docutils~=0.23.1",
+  "ty~=1.5.0",
+  "types-docutils~=0.23.2",
   { include-group = "doc-and-type" },
   { include-group = "test-and-type" },
 ]
 doc = [
-  "myst-parser[linkify]~=5.2.0",
+  "myst-parser[linkify]~=5.2.1",
   "sphinx-autobuild~=2025.8.25",
-  "sphinx-autodoc-typehints~=3.17.10",
+  "sphinx-autodoc-typehints~=3.17.13",
   "sphinx-copybutton~=0.5.2",
-  "sphinx-rtd-theme~=3.1.0",
+  "sphinx-rtd-theme~=3.1.1",
   { include-group = "doc-and-type" },
 ]
 doc-and-type = [
@@ -85,14 +85,14 @@ doc-and-type = [
 hook = [
   "mdformat~=1.0.0",
   "mdformat-footnote~=0.1.3",
-  "mdformat-frontmatter~=2.2.0",
+  "mdformat-frontmatter~=2.3.0",
   "mdformat-gfm~=1.0.0",
   "mdformat-ruff~=0.1.3",
   "mdformat-toc~=0.5.0",
   "pre-commit-hooks~=6.0.0",
-  "pyproject-fmt~=2.31.4",
+  "pyproject-fmt~=2.31.6",
   "sync-with-uv~=0.7.0",
-  "uv~=0.13.15",
+  "uv~=0.14.0",
   "zizmor~=1.33.1",
 ]
 pack = [
@@ -102,7 +102,7 @@ pack = [
   "tzdata>=2026.6; sys_platform=='win32'",
 ]
 test-and-type = [
-  "python-dotenv~=1.2.4",
+  "python-dotenv~=1.2.5",
 ]
 
 [tool.setuptools]
